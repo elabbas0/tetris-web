@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background: #1a1a1a;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+.game-container {
+    display: flex;
+    gap: 30px;
+}
+
+canvas {
+    border: 3px solid #333;
+    background: #000;
+}
+
+.info-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 20px;
+}
+
+.next-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px;
+    background: transparent;
+    border: 2px solid #333;
+    border-radius: 5px;
+}
+
+.next-label {
+    font-size: 18px;
+    font-weight: bold;
+    color: #00FF00;
+    text-align: center;
+}
+
+#next-piece {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#next-piece canvas {
+    border: 2px solid #333;
+    background-color: transparent;
+}
+
+#game-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#start-btn {
+    position: absolute;
+    padding: 15px 30px;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    background-color: #00FF00;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 5px #008000;
+    z-index: 10;
+}
+
+#start-btn:hover {
+    background-color: #32CD32;
+}
+
+#start-btn:active {
+    box-shadow: 0 2px #008000;
+    transform: translateY(3px);
+}
+
+.logo{
+    height: 100px;
+    width: 198px;
+    top:30px;
+    left: 42vw;
+}
+
+@media screen and (min-height: 721px) {
+    body {
+        /* This ensures the logo stays above the game on tall screens */
+        flex-direction: column; 
+    }
+}
+
+@media screen and (max-height: 720px) {
+    body {
+        flex-direction: row;
+        gap: 20px;
+    }
+    
+    .logo {
+        position: static; 
+    }
+}

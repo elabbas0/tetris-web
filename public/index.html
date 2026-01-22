@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <img class="logo" src="./assets/logo.png" alt="logo">
+    <div class="game-container">
+        <div id="game-wrapper" style="position: relative;">
+            <canvas id="tetris" width="300" height="600"></canvas>
+            <button id="start-btn" onclick="handleStartClick()">START GAME</button>
+        </div>
+        <div class="info-panel">
+            <div class="next-container">
+                <div class="next-label">NEXT PIECE</div>
+                <div id="next-piece"></div>
+            </div>
+            <div class="next-container">
+                <div class="next-label">HOLD</div>
+                <div id="hold-piece"></div>
+            </div>
+
+            <div class="score">Score: <span id="score">0</span></div>
+            <div class="level">Level: <span id="level">1</span></div>
+            <div class="lines">Lines: <span id="lines">0</span></div>
+        </div>
+    </div>
+    <script src="controller.js"></script>
+    <script src="renderer.js"></script>
+</body>
+
+</html>
